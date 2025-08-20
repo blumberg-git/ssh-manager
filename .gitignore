@@ -1,0 +1,31 @@
+# SSH Manager gitignore
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Log files
+*.log
+
+# Test files
+test_results.txt
+
+# Personal configuration (don't commit user configs)
+.ssh_manager/
+.ssh_manager_initialized
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
